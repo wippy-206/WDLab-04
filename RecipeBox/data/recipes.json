@@ -1,0 +1,198 @@
+[
+  {
+    "id": 1,
+    "name": "Phở bò tái chín",
+    "category": "Món chính",
+    "cuisine": "Việt Nam",
+    "time": 180,
+    "difficulty": "Khó",
+    "servings": 4,
+    "favorite": true,
+    "color": "#a84444",
+    "ingredients": [
+      "500g bánh phở tươi",
+      "400g thịt bò tái",
+      "1kg xương ống bò",
+      "1 củ gừng nướng",
+      "2 củ hành tím nướng",
+      "Hoa hồi, quế, thảo quả",
+      "Hành lá, ngò gai, giá đỗ"
+    ],
+    "notes": "Ninh xương lửa nhỏ và hớt bọt thường xuyên để nước dùng trong."
+  },
+  {
+    "id": 2,
+    "name": "Cơm chiên dương châu",
+    "category": "Món chính",
+    "cuisine": "Châu Á",
+    "time": 20,
+    "difficulty": "Dễ",
+    "servings": 2,
+    "favorite": false,
+    "color": "#d49a3a",
+    "ingredients": [
+      "2 chén cơm nguội",
+      "2 quả trứng gà",
+      "1 cây lạp xưởng",
+      "50g đậu Hà Lan",
+      "1/2 củ cà rốt",
+      "Hành lá, nước tương, tiêu"
+    ],
+    "notes": "Dùng cơm để qua đêm hạt sẽ tơi và ngon hơn."
+  },
+  {
+    "id": 3,
+    "name": "Mì Ý sốt bò bằm Bolognese",
+    "category": "Món chính",
+    "cuisine": "Châu Âu",
+    "time": 45,
+    "difficulty": "Vừa",
+    "servings": 3,
+    "favorite": true,
+    "color": "#b5562f",
+    "ingredients": [
+      "300g mì Spaghetti",
+      "250g thịt bò bằm",
+      "3 quả cà chua chín",
+      "1 củ hành tây",
+      "3 tép tỏi băm",
+      "Lá oregano, dầu ô liu",
+      "Phô mai Parmesan"
+    ],
+    "notes": "Luộc mì al dente và giữ lại một ít nước luộc mì để trộn sốt."
+  },
+  {
+    "id": 4,
+    "name": "Gỏi cuốn tôm thịt",
+    "category": "Món phụ",
+    "cuisine": "Việt Nam",
+    "time": 25,
+    "difficulty": "Dễ",
+    "servings": 3,
+    "favorite": true,
+    "color": "#5b853a",
+    "ingredients": [
+      "15 bánh tráng mỏng",
+      "200g tôm tươi luộc",
+      "200g thịt ba chỉ luộc",
+      "150g bún tươi",
+      "Xà lách, rau thơm, hẹ"
+    ],
+    "notes": "Ăn kèm tương đen pha bơ đậu phộng hoặc nước mắm chua ngọt."
+  },
+  {
+    "id": 5,
+    "name": "Salad Caesar gà nướng",
+    "category": "Món phụ",
+    "cuisine": "Châu Âu",
+    "time": 25,
+    "difficulty": "Dễ",
+    "servings": 2,
+    "favorite": false,
+    "color": "#4f7d4a",
+    "ingredients": [
+      "1 cây xà lách Romaine",
+      "150g ức gà áp chảo",
+      "50g bánh mì nướng giòn",
+      "30g phô mai Parmesan bào",
+      "Sốt Caesar"
+    ],
+    "notes": "Trộn sốt ngay trước khi ăn để rau và bánh mì giữ độ giòn."
+  },
+  {
+    "id": 6,
+    "name": "Kimchi jjigae (Canh kim chi)",
+    "category": "Món chính",
+    "cuisine": "Châu Á",
+    "time": 30,
+    "difficulty": "Vừa",
+    "servings": 2,
+    "favorite": true,
+    "color": "#c04930",
+    "ingredients": [
+      "200g kim chi cải thảo",
+      "150g thịt ba chỉ heo",
+      "1 bìa đậu hũ non",
+      "1 muỗng tương ớt Gochujang",
+      "Hành boa rô, tỏi băm"
+    ],
+    "notes": "Dùng kim chi đã lên men chua sẽ giúp nước canh đậm vị hơn."
+  },
+  {
+    "id": 7,
+    "name": "Bánh flan caramel",
+    "category": "Tráng miệng",
+    "cuisine": "Châu Âu",
+    "time": 55,
+    "difficulty": "Vừa",
+    "servings": 6,
+    "favorite": true,
+    "color": "#c98a1d",
+    "ingredients": [
+      "4 quả trứng gà",
+      "400ml sữa tươi không đường",
+      "100g đường",
+      "1 ống vani",
+      "50ml nước lọc"
+    ],
+    "notes": "Hấp lửa nhỏ nhất và lau nắp nồi định kỳ để bánh không bị rỗ."
+  },
+  {
+    "id": 8,
+    "name": "Chè khúc bạch",
+    "category": "Tráng miệng",
+    "cuisine": "Việt Nam",
+    "time": 90,
+    "difficulty": "Vừa",
+    "servings": 4,
+    "favorite": false,
+    "color": "#7a6855",
+    "ingredients": [
+      "250ml whipping cream",
+      "250ml sữa tươi",
+      "15g bột gelatin",
+      "100g đường phèn",
+      "Vải hoặc nhãn tươi",
+      "Hạnh nhân lát rang"
+    ],
+    "notes": "Làm lạnh ít nhất 2 giờ trước khi cắt khúc và chan nước đường."
+  },
+  {
+    "id": 9,
+    "name": "Cà phê muối Huế",
+    "category": "Đồ uống",
+    "cuisine": "Việt Nam",
+    "time": 10,
+    "difficulty": "Dễ",
+    "servings": 1,
+    "favorite": true,
+    "color": "#6e4c36",
+    "ingredients": [
+      "25ml cà phê phin",
+      "20ml sữa đặc",
+      "30ml whipping cream",
+      "1/4 muỗng cà phê muối tinh",
+      "Đá viên"
+    ],
+    "notes": "Đánh bông lớp kem muối nhẹ vừa đủ sánh để nổi trên mặt cà phê."
+  },
+  {
+    "id": 10,
+    "name": "Matcha Latte đá",
+    "category": "Đồ uống",
+    "cuisine": "Châu Á",
+    "time": 8,
+    "difficulty": "Dễ",
+    "servings": 1,
+    "favorite": false,
+    "color": "#5f8a5b",
+    "ingredients": [
+      "3g bột matcha Nhật",
+      "40ml nước nóng 75°C",
+      "150ml sữa tươi lạnh",
+      "15ml syrup đường",
+      "Đá viên"
+    ],
+    "notes": "Đánh tan bột matcha bằng chasen hoặc phới lồng để không vón cục."
+  }
+]
